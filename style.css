@@ -1,0 +1,14 @@
+body {
+    background-color: rgb(1980, 2965, 203);
+    text-align: center;
+}
+#uday{
+    height: 250px;
+    width: 250px;
+    border-radius: 100%;
+    border: 8px solid black
+}
+.head{
+    display: flex;
+    margin-left: 300px;
+}
